@@ -521,6 +521,16 @@
    "categories": []
   },
   {
+   "key": "cj_apijulianglive",
+   "name": "巨量资源┃刺桐┃采集",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": []
+  },
+  {
    "key": "cj_apiyyzytvvip",
    "name": "优质资源┃刺桐┃采集",
    "type": 1,
@@ -535,6 +545,16 @@
    "name": "360资源┃刺桐┃采集",
    "type": 1,
    "api": "https://360zy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": []
+  },
+  {
+   "key": "cj_apimaoyanapitop",
+   "name": "猫眼资源┃刺桐┃采集",
+   "type": 1,
+   "api": "https://api.maoyanapi.top/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
