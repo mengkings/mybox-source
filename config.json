@@ -551,16 +551,6 @@
    "categories": []
   },
   {
-   "key": "cj_apimaoyanapitop",
-   "name": "猫眼资源┃刺桐┃采集",
-   "type": 1,
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": []
-  },
-  {
    "key": "cj_apiniuniuzyme",
    "name": "牛牛资源┃刺桐┃采集",
    "type": 1,
